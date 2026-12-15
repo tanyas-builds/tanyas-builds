@@ -1,16 +1,15 @@
-## Hi there 👋
+# Tanya Chinyai
+Robotics engineer focused on motion planning and trajectory optimization.
+MS ECE (Purdue Northwest) · BS Mechatronics (UCT) · Hammond, IN
 
-<!--
-**tanyas-builds/tanyas-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**What I build:** jerk-constrained, time-optimal trajectories that run on real arms (UR3, myCobot).
 
-Here are some ideas to get you started:
+**Highlights**
+- 🦾 [Jerk-constrained trajectory planning](link): thesis code, 10–20% cycle-time reduction on hardware
+- 🔁 [MoveIt2 jerk bridge](link): jerk-limited quintic vs. TOTG retiming comparison
+- 📐 [IK Visualizer](link): N-DOF FK/IK with damped least squares, interactive 3D
+- 📄 IEEE UEMCON 2025 (lead author), IEEE SoutheastCon 2025 (co-author)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python · MATLAB · ROS 2 · MoveIt 2 · C++ (learning)
+
+📫 [LinkedIn](link) · [Google Scholar](link) · email
