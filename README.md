@@ -11,4 +11,4 @@ MS ECE (Purdue Northwest) · BS Mechatronics (UCT) · Hammond, IN
 
 **Stack:** Python · MATLAB · ROS 2 · MoveIt 2 · C++ (learning)
   
-📫 [LinkedIn](https://www.linkedin.com/in/tanyaradzwa-chinyai-94b101291/) · [Google Scholar](https://scholar.google.com/citations?user=t8Rt48kAAAAJ&hl=en) · [Email](mailto:tchinyai@gmail.com)
+📫 [LinkedIn](https://www.linkedin.com/in/tanyaradzwa-chinyai-94b101291/) · [Google Scholar](https://scholar.google.com/citations?user=t8Rt48kAAAAJ&hl=en) · [Email](tchinyai@gmail.com)
