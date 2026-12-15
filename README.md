@@ -12,4 +12,4 @@ MS ECE (Purdue Northwest) · BS Mechatronics (UCT) · Hammond, IN
 
 **Stack:** Python · MATLAB · ROS 2 · MoveIt 2 · C++ (learning)
 
-📫 [LinkedIn](link) · [Google Scholar](link) · email
+📫 [LinkedIn](link) · [Google Scholar](link) · tchinyai@gmail.com
