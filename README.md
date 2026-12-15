@@ -6,7 +6,7 @@ MS ECE (Purdue Northwest) · BS Mechatronics (UCT) · Hammond, IN
 
 **Highlights**
 - 🦾 [Jerk-constrained trajectory planning](https://github.com/tanyas-builds/Differentiable-Jerk-Constrained-Optimal-Time-Trajectory-Planning-for-Robotic-Systems.git): thesis code, 10–20% cycle-time reduction on hardware
-- 🔁 [MoveIt2 jerk bridge](): jerk-limited quintic vs. TOTG retiming comparison
+- 🔁 [MoveIt2 jerk bridge](https://github.com/tanyas-builds/Moveit2-jerk-bridge.git): jerk-limited quintic vs. TOTG retiming comparison
 - 📐 [IK Visualizer](https://github.com/YOUR-USERNAME/ik-visualizer): N-DOF FK/IK with damped least squares, interactive 3D
 
 **Stack:** Python · MATLAB · ROS 2 · MoveIt 2 · C++ (learning)
